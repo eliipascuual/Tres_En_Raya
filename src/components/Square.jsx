@@ -4,10 +4,17 @@ const squareStyle = {
 };
 
 export default function Square(props) {
+  function squareClick() {
+    if (props.value === "-") {
+      props.boardClick(props.rowIndex, props.columnIndex);
+    }
+  }
+
   return (
     <button
       style={squareStyle}
-      onClick={() => props.boardClick(props.rowIndex, props.columnIndex)}
+      onClick={squareClick}
+      className={props.value === "-" ? "clickable" : "no_clickable"}
     >
       {props.value}
     </button>

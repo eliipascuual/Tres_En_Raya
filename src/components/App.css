@@ -1,3 +1,11 @@
 .App {
   text-align: center;
 }
+
+.clickable {
+  cursor: pointer;
+}
+
+.no_clickable {
+  cursor: not-allowed;
+}
